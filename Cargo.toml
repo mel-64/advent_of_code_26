@@ -1,0 +1,12 @@
+[package]
+name = "advent_of_code_26"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "lib"
+
+[dependencies]
+anyhow = "1"
+ureq = "3"
+rpassword = "7"
